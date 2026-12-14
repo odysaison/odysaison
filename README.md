@@ -1,16 +1,15 @@
-## Hi there 👋
+# OdySaison 🧭
 
-<!--
-**odysaison/odysaison** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Find where to travel based on real 2021–2025 climate data—not 30-year-old averages.**
 
-Here are some ideas to get you started:
+🌐 Live site: [odysaison.com](https://odysaison.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Features
+- **Real recent climate data (2021–2025):** Copernicus ERA5 & Open-Meteo historical reanalysis aggregated across **24 fortnights/year** for **85+ destinations** (Europe, overseas territories & worldwide).
+- **Actionable weather metrics:** median air max (P50), **P90 heatwave peak**, sea surface temperature, and average rainy days.
+- **Multimodal transport:** indicative round-trip flight prices by month from French & border airports, plus **low-carbon train alternatives** (duration, direct & night trains).
+- **Pre-filled trip toolbox:** dynamic deep links with destination, origin airport, and selected fortnight (stays, flights, activities, car rentals, non-EU eSIMs).
+
+## Tech Stack
+- **Frontend:** Astro, Tailwind CSS, TypeScript
+- **Data pipeline:** Python (ERA5 / Open-Meteo aggregation)
